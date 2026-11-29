@@ -69,7 +69,7 @@ cyberattack-detection/
 ├── merge_sort.py        Merge Sort
 ├── binary_search.py     Binary Search
 ├── detector.py          reads the log, counts per IP, applies the rules
-└── app.py               desktop window (Tkinter)
+├── app.py               desktop window (Tkinter)
 ```
 
 ## Log file format
@@ -91,6 +91,7 @@ documentation (192.0.2.x, 198.51.100.x, 203.0.113.x), so no real person's IP is 
 ## Run from source
 
 Requires Python 3 (Tkinter is included with Python on Windows).
+The app uses only Python's built-in libraries, so nothing has to be installed to run it.
 
 ```
 python app.py
@@ -101,7 +102,7 @@ python app.py
 Install PyInstaller once:
 
 ```
-pip install pyinstaller
+pip install -r requirements.txt
 ```
 
 Build from the project folder:

@@ -1,0 +1,6 @@
+# The app itself only uses libraries that come with Python:
+# tkinter, csv, os, sys, datetime
+# Nothing to install to run it: python app.py
+
+# Needed only to build the .exe
+pyinstaller
