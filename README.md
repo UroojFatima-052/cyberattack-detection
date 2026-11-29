@@ -61,15 +61,16 @@ All sorting and searching is written by us. No built-in `sort()` or `sorted()` i
 ```
 cyberattack-detection/
 ├── data/
-│   ├── sample_log.csv   sample log (143 rows) with normal and attack rows
+│   ├── sample_log.csv   sample log (164 rows) with normal and attack rows
 │   └── blacklist.csv    known bad IPs (kept unsorted on purpose)
 ├── tests/
-│   ├── edge_cases.csv   tests the exact limits (5 vs 6, 20 vs 21)
+│   ├── edge_cases.csv   tests the exact limits of every rule
 │   └── README.md        expected results
 ├── merge_sort.py        Merge Sort
 ├── binary_search.py     Binary Search
 ├── detector.py          reads the log, counts per IP, applies the rules
 ├── app.py               desktop window (Tkinter)
+└── requirements.txt     PyInstaller (only needed to build the .exe)
 ```
 
 ## Log file format
